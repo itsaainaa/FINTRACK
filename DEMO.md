@@ -1,74 +1,71 @@
+# Project Demonstration
 
-# Project Demo
+## Application Dashboard
+[View Screenshot](screenshots/load.png)
 
-## 1. Application Dashboard
-The main application interface, providing an overview of the available features and navigation.
+![Application Dashboard](screenshots/load.png)
 
-![Application Dashboard](load.png)
+## Category Management
+[View Screenshot](screenshots/catagory.png)
 
-## 2. Category Management
-Interface for managing and organising expense categories.
+![Category Management](screenshots/catagory.png)
 
-![Category Management](catagory.png)
+## Budget Management
+[View Screenshot](screenshots/budget%20add.png)
 
-## 3. Budget Management
-Interface for adding and managing budget allocations.
+![Budget Management](screenshots/budget%20add.png)
 
-![Budget Management](budget%20add.png)
+## Expense Management
+[View Screenshot](screenshots/expnese%20add.png)
 
-## 4. Expense Management
-Interface for recording and adding new expenses.
+![Expense Management](screenshots/expnese%20add.png)
 
-![Expense Management](expnese%20add.png)
+## Financial Matrix
+[View Screenshot](screenshots/matrix.png)
 
-## 5. Financial Matrix
-A structured view of financial data for tracking and analysing transactions.
+![Financial Matrix](screenshots/matrix.png)
 
-![Financial Matrix](matrix.png)
+## Transaction Search
+[View Screenshot](screenshots/search.png)
 
-## 6. Transaction Search
-Search functionality for locating specific financial records and transactions.
+![Transaction Search](screenshots/search.png)
 
-![Transaction Search](search.png)
+## Session Loading
+[View Screenshot](screenshots/load%20session.png)
 
-## 7. Session Loading
-Interface for loading previously saved application sessions.
+![Session Loading](screenshots/load%20session.png)
 
-![Load Session](load%20session.png)
+## Session Saving
+[View Screenshot](screenshots/save%20session.png)
 
-## 8. Session Saving
-Functionality for saving application sessions and preserving user progress.
+![Session Saving](screenshots/save%20session.png)
 
-![Save Session](save%20session.png)
+## Refund and Return Management
+[View Screenshot](screenshots/refundr%20and%20eturn.png)
 
-## 9. Refund and Return Management
-Interface for recording and managing refund and return transactions.
+![Refund and Return Management](screenshots/refundr%20and%20eturn.png)
 
-![Refund and Return](refundr%20and%20eturn.png)
-# Dashboard Demonstration
+## Dashboard Visualizations
 
-The following screenshots showcase the interactive dashboard and its analytical visualizations.
+### Dashboard Overview
+[View Dashboard 1](screenshots/dashboard1.png)
 
-
-[View Dashboard](screenshot/dashboard1.png)
-
-![Dashboard 1](screenshot/dashboard1.png)
+![Dashboard 1](screenshots/dashboard1.png)
 
 
-[View Dashboard](screenshot/dashboard2.png)
+[View Dashboard 2](screenshots/dashboard2.png)
 
-![Dashboard 2](screenshot/dashboard2.png)
+![Dashboard 2](screenshots/dashboard2.png)
+
+[View Dashboard 3](screenshots/dashboard3.png)
+
+![Dashboard 3](screenshots/dashboard3.png)
+
+[View Dashboard 4](screenshots/dashboard4.png)
+
+![Dashboard 4](screenshots/dashboard4.png)
 
 
-[View Dashboard](screenshot/dashboard3.png)
+[View Dashboard 5](screenshots/dashboard5.png)
 
-![Dashboard 3](screenshot/dashboard3.png)
-
-
-[View Dashboard](screenshot/dashboard4.png)
-
-![Dashboard 4](screenshot/dashboard4.png)
-
-[View Dashboard](screenshot/dashboard5.png)
-
-![Dashboard 5](screenshot/dashboard5.png)
+![Dashboard 5](screenshots/dashboard5.png)
