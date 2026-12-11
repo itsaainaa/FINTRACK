@@ -45,3 +45,30 @@ Functionality for saving application sessions and preserving user progress.
 Interface for recording and managing refund and return transactions.
 
 ![Refund and Return](refundr%20and%20eturn.png)
+# Dashboard Demonstration
+
+The following screenshots showcase the interactive dashboard and its analytical visualizations.
+
+
+[View Dashboard](screenshot/dashboard1.png)
+
+![Dashboard 1](screenshot/dashboard1.png)
+
+
+[View Dashboard](screenshot/dashboard2.png)
+
+![Dashboard 2](screenshot/dashboard2.png)
+
+
+[View Dashboard](screenshot/dashboard3.png)
+
+![Dashboard 3](screenshot/dashboard3.png)
+
+
+[View Dashboard](screenshot/dashboard4.png)
+
+![Dashboard 4](screenshot/dashboard4.png)
+
+[View Dashboard](screenshot/dashboard5.png)
+
+![Dashboard 5](screenshot/dashboard5.png)
