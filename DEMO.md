@@ -57,15 +57,17 @@
 
 ![Dashboard 2](screenshots/dashboard2.png)
 
-[View Dashboard 3](screenshots/dashboard3.png)
+### Analytical Visualizations
+[View Dashboard 3](screenshots/dashboard%203.png)
 
-![Dashboard 3](screenshots/dashboard3.png)
+![Dashboard 3](screenshots/dashboard%203.png)
 
-[View Dashboard 4](screenshots/dashboard4.png)
+### Statistical Overview
+[View Dashboard 4](screenshots/dashboard%204.png)
 
-![Dashboard 4](screenshots/dashboard4.png)
+![Dashboard 4](screenshots/dashboard%204.png)
 
+### Dashboard Analysis
+[View Dashboard 5](screenshots/dashboard%205.png)
 
-[View Dashboard 5](screenshots/dashboard5.png)
-
-![Dashboard 5](screenshots/dashboard5.png)
+![Dashboard 5](screenshots/dashboard%205.png)
